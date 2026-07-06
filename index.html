@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sanskrit Guru — Learn Sanskrit Offline</title>
+  <title>Sanskrit Guru — Speak the Language of the Gods</title>
   
   <!-- SEO & ASO Metadata -->
   <meta name="description" content="Master Sanskrit grammar, vocabulary, and sacred Gita shlokas offline. Experience gamified learning with daily streaks, pronunciation speaker guides, and matching puzzles.">
@@ -13,14 +13,14 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sanskrit-guru.vercel.app/">
   <meta property="og:title" content="Sanskrit Guru — Speak the Language of the Gods">
-  <meta property="og:description" content="Gamified Sanskrit learning with interactive sentence builder, TTS speech recitations, and daily streaks. Download offline now!">
+  <meta property="og:description" content="Gamified Sanskrit learning with interactive sentence builders, synthesized temple bell chimes, and daily streaks.">
   <meta property="og:image" content="./assets/og-image.png">
 
   <!-- Twitter Share Preview -->
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://sanskrit-guru.vercel.app/">
   <meta property="twitter:title" content="Sanskrit Guru — Learn Sanskrit Offline">
-  <meta property="twitter:description" content="Gamified Sanskrit learning app with interactive sentence builders, TTS speech recitations, and daily streaks.">
+  <meta property="twitter:description" content="Gamified Sanskrit learning app with interactive sentence builders, synthesized temple bell chimes, and daily streaks.">
   <meta property="twitter:image" content="./assets/og-image.png">
 
   <!-- Favicon -->
@@ -29,23 +29,29 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
   
   <!-- CSS Stylesheet -->
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+  <!-- Particle Canvas Overlay for Success Celebration -->
+  <canvas id="star-canvas"></canvas>
+
   <!-- Navigation Bar -->
   <nav class="glass-navbar">
     <div class="nav-container">
       <div class="logo-group">
-        <img src="./assets/favicon.png" alt="Sanskrit Guru Logo" class="nav-logo">
+        <div class="logo-flame-wrapper">
+          <img src="./assets/favicon.png" alt="Sanskrit Guru Logo" class="nav-logo">
+          <div class="logo-glow"></div>
+        </div>
         <span class="nav-brand">Sanskrit <span class="accent">Guru</span></span>
       </div>
       <div class="nav-links">
         <a href="#features">Features</a>
-        <a href="#demo">Interactive Demo</a>
+        <a href="#sandbox">Interactive Sandbox</a>
         <a href="privacy.html" class="nav-privacy">Privacy Policy</a>
         <a href="#download" class="cta-nav">Download APK</a>
       </div>
@@ -58,83 +64,133 @@
       <div class="hero-text-content">
         <div class="tag-badge">🚩 DEVAVANI SANSKRIT</div>
         <h1 class="hero-title">
-          Learn the Language of <br>
-          <span class="gradient-text">Gods & Rishis</span>
+          Experience the Sound of <br>
+          <span class="gradient-text">Ancient Wisdom</span>
         </h1>
         <p class="hero-description">
-          Sanskrit Guru combines ancient Vedic scriptures with Duolingo-style gamification. Master the alphabet, grammatical Vibhaktis, and sacred Bhagavad Gita shlokas with word-by-word sandhi breakdowns. 100% offline.
+          Sanskrit Guru merges age-old Vedic scriptures with modern gamified science. Build sentences, track daily habits, and decode Bhagavad Gita shlokas offline.
         </p>
+
+        <!-- Interactive Ambient Sound Module -->
+        <div class="sound-module-card">
+          <div class="sound-module-info">
+            <span class="sound-label">Vedic Audio Simulator</span>
+            <span class="sound-title">Synthesize Temple Bell Chime</span>
+          </div>
+          <button id="sound-play-btn" class="sound-play-btn" aria-label="Play Temple Bell">
+            <span class="play-icon">🔔</span>
+          </button>
+        </div>
+
         <div class="hero-buttons">
           <a href="#download" class="btn-primary">
-            <span class="btn-icon">⬇️</span>
             Get Sanskrit Guru
           </a>
-          <a href="#demo" class="btn-secondary">Try Interactive Demo</a>
+          <a href="#sandbox" class="btn-secondary">Explore Sandbox</a>
         </div>
       </div>
+
+      <!-- Hero Device Showcase -->
       <div class="hero-mockup-content">
-        <div class="phone-frame">
-          <img src="./assets/hero-screenshot.png" alt="Sanskrit Guru App Screenshot" class="phone-screen">
-          <div class="glow-orb"></div>
+        <div class="phone-wrapper-tilt">
+          <div class="phone-frame">
+            <img src="./assets/hero-screenshot.png" alt="Sanskrit Guru App Screenshot" class="phone-screen">
+          </div>
+          <div class="phone-shadow"></div>
+          <div class=" वैदिक-glow"></div>
         </div>
       </div>
     </div>
   </header>
 
-  <!-- Features Grid -->
-  <section id="features" class="features-section">
+  <!-- Interactive Sandbox Puzzles (Pro Feature) -->
+  <section id="sandbox" class="sandbox-section">
     <div class="section-header">
-      <h2 class="section-title">Why Learn with <span class="gradient-text">Sanskrit Guru?</span></h2>
-      <p class="section-subtitle">A professional learning framework built for high retention and organic engagement.</p>
+      <div class="tag-badge-gold">🎮 APP PLAYGROUND</div>
+      <h2 class="section-title">Interactive <span class="gradient-text">Shloka Builder</span></h2>
+      <p class="section-subtitle">Rebuild this holy shloka by tapping the Devanagari blocks in correct order. Clear the puzzle to trigger a golden star shower!</p>
     </div>
-    
-    <div class="features-grid">
-      <div class="feature-card">
-        <div class="card-icon">🔥</div>
-        <h3>Daily Sadhana Streaks</h3>
-        <p>Keep your daily streak alive! Protect your learning flow with interactive daily notifications and streak shields.</p>
+
+    <div class="sandbox-container">
+      <!-- Target Goal Board -->
+      <div class="sandbox-puzzle-card">
+        <div class="puzzle-header">
+          <span class="puzzle-reference">Bhagavad Gita 2.47 (Segment)</span>
+          <span class="puzzle-score" id="puzzle-progress">0/3 Completed</span>
+        </div>
+        
+        <!-- Scrambled target display -->
+        <div class="shloka-display-box">
+          <div class="shloka-line-placeholder" id="shloka-target-display">
+            <!-- Assembled words go here -->
+            <span class="placeholder-word">Assembling devavani...</span>
+          </div>
+          <p class="shloka-translation">
+            "Your right is to perform your duty, but never to its fruits."
+          </p>
+        </div>
+
+        <!-- Scrambled word bank -->
+        <div class="word-bank-title">TAP TO ORGANIZE WORDS:</div>
+        <div class="word-bank" id="word-bank-container">
+          <!-- Word blocks will render here -->
+        </div>
+
+        <!-- Action tools -->
+        <div class="puzzle-actions">
+          <button id="reset-puzzle-btn" class="btn-reset">Reset Puzzle</button>
+        </div>
       </div>
 
-      <div class="feature-card">
-        <div class="card-icon">🔊</div>
-        <h3>Devanagari TTS Reciter</h3>
-        <p>Listen to accurate native Sanskrit pronunciations. Tap text anywhere in the app to hear accurate sandhi recitations.</p>
-      </div>
-
-      <div class="feature-card">
-        <div class="card-icon">🧩</div>
-        <h3>Gamified Puzzles</h3>
-        <p>Translate and construct sentences using the scrambled block builder. Match vocabulary matrix grids under pressure.</p>
-      </div>
-
-      <div class="feature-card">
-        <div class="card-icon">📖</div>
-        <h3>Bhagavad Gita Shlokas</h3>
-        <p>Unlock advanced levels and decode authentic Vedic shlokas with detailed English and Bengali word-by-word translations.</p>
+      <!-- Live Streak Widget Simulator -->
+      <div class="streak-widget-card">
+        <div class="widget-header">
+          <span class="widget-badge">Streak Widget Simulator</span>
+        </div>
+        <div class="widget-main">
+          <div class="flame-trigger-wrapper" id="flame-streak-trigger">
+            <div class="flame-glow-effect"></div>
+            <div class="streak-flame-icon">🔥</div>
+          </div>
+          <div class="streak-counter-box">
+            <span class="streak-count" id="streak-counter-value">5</span>
+            <span class="streak-days">Consecutive Days</span>
+          </div>
+          <p class="streak-widget-info">
+            Tap the sacred flame to complete today's Sadhana study goal and increment your streak!
+          </p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Interactive Demo / Sandbox Puzzles -->
-  <section id="demo" class="demo-section">
-    <div class="demo-container">
-      <div class="demo-info">
-        <h2 class="section-title">Play a Demo <br><span class="gradient-text">Right in Your Browser</span></h2>
-        <p class="demo-description">
-          Match the Sanskrit words with their translations. Connect correct pairs to experience our signature haptic learning mechanics!
-        </p>
-        <div class="score-board">
-          <span>Match Score:</span> <span id="score-value" class="accent">0/3</span>
-        </div>
+  <!-- Features Grid -->
+  <section id="features" class="features-section">
+    <div class="section-header">
+      <h2 class="section-title">The Sanskrit Guru <span class="gradient-text">Ecosystem</span></h2>
+      <p class="section-subtitle">An elegant offline curriculum engineered for organic search reach and absolute user engagement.</p>
+    </div>
+    
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="card-glow-border"></div>
+        <div class="card-icon">🔥</div>
+        <h3>Habit Streaks</h3>
+        <p>Maintain your daily Sadhana study habits. Protect your achievements with notifications and streak shields.</p>
       </div>
-      
-      <div class="demo-game-box">
-        <div class="game-column" id="sanskrit-words">
-          <!-- Sanskrit options will be rendered by JS -->
-        </div>
-        <div class="game-column" id="translation-words">
-          <!-- Translation options will be rendered by JS -->
-        </div>
+
+      <div class="feature-card">
+        <div class="card-glow-border"></div>
+        <div class="card-icon">🗣️</div>
+        <h3>Speech TTS Guide</h3>
+        <p>Hear sandhis broken down syllable-by-syllable. Sanskrit Guru uses offline TTS engines for authentic pronunciation.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="card-glow-border"></div>
+        <div class="card-icon">🎯</div>
+        <h3>Vedic Curriculum</h3>
+        <p>Progress step-by-step from vowels, consonants, vocabulary tenses, grammar Vibhaktis, up to complex shlokas.</p>
       </div>
     </div>
   </section>
@@ -142,8 +198,9 @@
   <!-- Download Section -->
   <section id="download" class="download-section">
     <div class="download-card">
-      <h2 class="download-title">Start Your Sanskrit Journey Today</h2>
-      <p class="download-subtitle">Download the production-ready APK now or check out the official Play Store release.</p>
+      <div class="download-card-glow"></div>
+      <h2 class="download-title">Speak the Language of Rishis</h2>
+      <p class="download-subtitle">Download the APK directly or get it on Google Play to begin your journey offline.</p>
       <div class="download-buttons">
         <a href="#" class="store-button">
           <span class="store-icon">🤖</span>
@@ -155,13 +212,13 @@
         <a href="#" class="store-button secondary">
           <span class="store-icon">🎁</span>
           <div class="store-text">
-            <span class="store-small">Get it on</span>
+            <span class="store-small">Available on</span>
             <span class="store-bold">Google Play Store</span>
           </div>
         </a>
       </div>
       <p class="privacy-note">
-        No ads? Unlock Premium Sadhak via UPI app linking for a lifetime ad-free experience.
+        100% Privacy Focused. All progress records are saved locally using device client storage.
       </p>
     </div>
   </section>
